@@ -15,6 +15,7 @@ Information in your commit message:
 * The **language name** (and dialect, if applicable) of the language you are adding localization support for (like in the `Languages.json` file)
 * Which **version of Obduction** you used to test your translations
 * A **short summary** (1-2 sentences) about your translation approach
+
 Data included in your pull request:
 * New language's localization folder that has all files translated to the language desired
 * Optional: If desired, a .txt file of a longer summary of your localization approach and notes (placed within your language's new directory)
