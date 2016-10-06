@@ -51,6 +51,9 @@ If the pull request is still open and not yet accepted by our team, you can comm
 ### I want a language I speak to be supported in the game, but I don't have time to translate all of the files. What can I do?
 You are more than welcome to express your interest in our subforums for Obduction's localization [here](http://forums.cyan.com).
 
+### I see that someone has contributed a language that I would like to use in my local copy of Obduction. How can I get their translated files?
+On [the front page of our repository](https://github.com/Cyan-Inc/ObductionFanLocalization), there is a button that says "Clone or Download" on the middle-right of the page, and is green. Click on that button and press "Download ZIP". This will grab all approved localization changes made to the repository's master branch.
+
 ### My pull request was rejected. What happened?
 If your pull request was rejected, you may not have followed all of the instructions required in the README on the front page of this repository. We will try and be specific with you in a comment on the pull request.
 
