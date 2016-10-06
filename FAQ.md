@@ -7,7 +7,7 @@
 6. Once all of your files are translated and have been verified as displaying correctly in the game, you can make a pull request into this repository with that folder you created.
 
 ### What information or data do I need to include in my pull request?
-Information in your commit message:
+*Information* included in your commit message:
 * Your **email address** that we may use to contact you directly
 * Your **name or identifier** (can be a username you go by), and -- if applicable -- the name or identifier of person(s) whom you are contributing on behalf of (and please include a link to their specific written permission for you to do so)
 * The **language ID** (two character identifier) of the language you are adding localization support for (like in the `Languages.json` file)
@@ -16,8 +16,8 @@ Information in your commit message:
 * Which **version of Obduction** you used to test your translations
 * A **short summary** (1-2 sentences) about your translation approach
 
-Data included in your pull request:
-* New language's localization folder that has all files translated to the language desired
+*Data* included in your pull request:
+* **New language's localization folder that has all files translated to the language desired**
 * Optional: If desired, a .txt file of a longer summary of your localization approach and notes (placed within your language's new directory)
 
 ### Do I need to test my new language support in my local copy of the game before making a pull request?
