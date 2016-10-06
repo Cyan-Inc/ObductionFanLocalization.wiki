@@ -1,4 +1,4 @@
-### I'm unfamiliar with GitHub, but I would like to contribute a support for a language I've localized for Obduction. How can I share my work with you?
+### I'm unfamiliar with GitHub, but I would like to contribute a language I've localized for Obduction. How can I share my work with you?
 1. Create a GitHub account.
 2. Visit [our repository's Localization directory](https://github.com/Cyan-Inc/ObductionFanLocalization/tree/master/Localization).
 3. Click on the "Upload Files" button that is sitting just above the "latest commit" message, near the top right of the screen.
