@@ -1,3 +1,9 @@
+### I'm adding support for language X and want to share what I have so far. Can I make a pull request with the files I modified so far?
+Please only create a pull request when you have translated the entirety of the files that need translation for your language. If you would like to discuss the work you've done so far, you're welcome to share it with our community on the [Obduction localization forums](http://forums.cyan.com/index.php).
+
+### Can I submit changes to the `de`, `en`, `es`, `fr`, `it`, `pl`, `ru`, and `zh` directories in the game's localization directory?
+Small changes for our base supported languages in Obduction should be submitted through our [helpdesk site](http://support.cyan.com). In our GitHub repo, please only submit additions for new localization support for Obduction.
+
 ### I know of someone who already localized files in Obduction to work with a language that isn't already supported. Can I submit their contribution?
 If you have explicit written permission from them for you to submit their files, then yes, you may share their contribution and provide us with their email address for us to contact them if we decide to use their work in the game. Stealing other people's work isn't cool, and if we find out that you have been giving yourself credit for something someone else did without their explicit written permission to do so, we will not let you contribute to our repository anymore.
 
