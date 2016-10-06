@@ -1,3 +1,6 @@
+### Do I need to test my new language support in my local copy of the game before making a pull request?
+Yes.
+
 ### I'm adding support for language X and want to share what I have so far. Can I make a pull request with the files I modified so far?
 Please only create a pull request when you have translated the entirety of the files that need translation for your language. If you would like to discuss the work you've done so far, you're welcome to share it with our community on the [Obduction localization forums](http://forums.cyan.com/index.php).
 
