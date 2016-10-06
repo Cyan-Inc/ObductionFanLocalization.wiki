@@ -8,7 +8,7 @@
 
 ### What information or data do I need to include in my pull request?
 * Your email address that we may use to contact you directly
-* Your name or identifier (can be a username you go by), or the name or identifier of person(s) whom you are contributing on behalf of (and please include a link to their specific written permission for you to do so)
+* Your name or identifier (can be a username you go by), and -- if applicable -- the name or identifier of person(s) whom you are contributing on behalf of (and please include a link to their specific written permission for you to do so)
 * The name (and dialect, if applicable) of the language you are adding localization support for
 * Which version of Obduction you used to test your translations
 * A summary about your translation approach, if necessary (you may include this in a .txt file if you have a lot of notes)
